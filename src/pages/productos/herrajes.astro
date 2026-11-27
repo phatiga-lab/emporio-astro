@@ -1,0 +1,231 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+
+const productos = [
+  {
+    nombre: 'Bisagras Hidráulicas',
+    categoria: 'puertas',
+    descripcion: 'Bisagras con cierre automático y suave',
+    especificaciones: ['Cierre silencioso', 'Acero inoxidable', 'Ángulo ajustable']
+  },
+  {
+    nombre: 'Pomos y Tiraderas',
+    categoria: 'muebles',
+    descripcion: 'Mangos y pomos decorativos para muebles',
+    especificaciones: ['Variados estilos', 'Diferentes acabados', 'Fácil instalación']
+  },
+  {
+    nombre: 'Cerraduras de Seguridad',
+    categoria: 'puertas',
+    descripcion: 'Cerraduras de alta seguridad',
+    especificaciones: ['Múltiples puntos', 'Llaves de seguridad', 'Duraderas']
+  },
+  {
+    nombre: 'Correderas de Cajones',
+    categoria: 'muebles',
+    descripcion: 'Guías para gavetas y gavetas',
+    especificaciones: ['Movimiento suave', 'Capacidad de carga', 'Acero templado']
+  },
+  {
+    nombre: 'Escuadras y Pletinas',
+    categoria: 'construcción',
+    descripcion: 'Refuerzos de acero para uniones',
+    especificaciones: ['Variados tamaños', 'Acero galvanizado', 'Alta resistencia']
+  },
+  {
+    nombre: 'Tornillos y Tuercas',
+    categoria: 'construcción',
+    descripcion: 'Tornillería variada en acero inox',
+    especificaciones: ['Múltiples tamaños', 'Acero inoxidable', 'Precisión']
+  },
+  {
+    nombre: 'Pasadores de Puerta',
+    categoria: 'puertas',
+    descripcion: 'Sistemas de pasadores para puertas',
+    especificaciones: ['Ajuste fino', 'Acero cromado', 'Duraderos']
+  },
+  {
+    nombre: 'Cremalleras Metálicas',
+    categoria: 'construcción',
+    descripcion: 'Sistemas de cremallera y piñón',
+    especificaciones: ['Movimiento preciso', 'Larga duración', 'Silenciosas']
+  }
+];
+---
+
+<MainLayout
+  title="Herrajes | El Emporio del Terciado"
+  description="Herrajes para muebles, puertas y construcción. Calidad y durabilidad garantizadas."
+>
+  <!-- Breadcrumb -->
+  <div class="bg-bg-cream border-b border-border-soft sticky top-16 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 text-sm text-text-muted">
+      <a href="/" class="hover:text-accent-warm">Inicio</a>
+      <span class="mx-2">/</span>
+      <span class="text-text-dark">Herrajes</span>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-r from-primary to-primary-dark text-white py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h1 class="text-4xl font-bold mb-4">Herrajes y Accesorios Metálicos</h1>
+      <p class="text-lg text-white/90">
+        Componentes de precisión para muebles, puertas y sistemas constructivos
+      </p>
+    </div>
+  </section>
+
+  <!-- Filtros -->
+  <section class="bg-white border-b border-border-soft py-6 px-4 sticky top-24 z-30">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex gap-4 overflow-x-auto">
+        <button
+          class="btn-filter active px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="todos"
+          onclick="filterProducts('todos')"
+        >
+          Todos
+        </button>
+        <button
+          class="btn-filter px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="muebles"
+          onclick="filterProducts('muebles')"
+        >
+          Muebles
+        </button>
+        <button
+          class="btn-filter px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="puertas"
+          onclick="filterProducts('puertas')"
+        >
+          Puertas
+        </button>
+        <button
+          class="btn-filter px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="construcción"
+          onclick="filterProducts('construcción')"
+        >
+          Construcción
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grid de Herrajes -->
+  <section class="py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {productos.map((producto) => (
+          <div
+            class="producto-card bg-white border border-border-soft rounded-lg overflow-hidden hover:shadow-lg transition-all hover:translate-y-[-4px]"
+            data-categoria={producto.categoria}
+          >
+            <div class="h-48 bg-gradient-to-br from-accent-warm to-primary flex items-center justify-center text-white text-5xl">
+              🔩
+            </div>
+
+            <div class="p-6">
+              <span class="text-xs font-bold text-accent-warm uppercase">
+                {producto.categoria}
+              </span>
+              <h3 class="text-2xl font-bold text-primary mt-2 mb-2">
+                {producto.nombre}
+              </h3>
+              <p class="text-text-muted mb-4">
+                {producto.descripcion}
+              </p>
+
+              <div class="bg-bg-cream p-4 rounded-lg mb-6">
+                <p class="text-xs font-bold text-primary mb-3">CARACTERÍSTICAS</p>
+                <ul class="space-y-1">
+                  {producto.especificaciones.map((spec) => (
+                    <li class="text-sm text-text-muted flex items-start">
+                      <span class="text-accent-warm mr-2">▸</span>
+                      {spec}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <a
+                href="/contacto"
+                class="block w-full px-4 py-3 bg-gradient-to-r from-accent-warm to-accent-gold text-white rounded-lg font-semibold text-center hover:shadow-lg transition-all hover:translate-y-[-2px]"
+              >
+                Consultar Stock
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="bg-gradient-to-r from-accent-warm to-accent-gold text-white py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">¿Necesitás herraje específico?</h2>
+      <p class="text-lg mb-8">
+        Consulta por proyectos y necesidades especiales
+      </p>
+      <div class="flex gap-4 justify-center">
+        <a
+          href="tel:+542214821100"
+          class="px-6 py-3 bg-white text-accent-warm rounded-lg font-bold hover:shadow-lg transition-all"
+        >
+          Llamar
+        </a>
+        <a
+          href="/contacto"
+          class="px-6 py-3 bg-white/20 text-white rounded-lg font-bold hover:bg-white/30 transition-all border border-white"
+        >
+          Contacto
+        </a>
+      </div>
+    </div>
+  </section>
+</MainLayout>
+
+<script>
+  function filterProducts(categoria) {
+    document.querySelectorAll('.btn-filter').forEach(btn => {
+      btn.classList.remove('active');
+    });
+    document.querySelector(`[data-filter="${categoria}"]`).classList.add('active');
+
+    const cards = document.querySelectorAll('.producto-card');
+    cards.forEach(card => {
+      if (categoria === 'todos' || card.dataset.categoria === categoria) {
+        card.style.display = '';
+        card.classList.add('animate-in');
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
+
+<style is:global>
+  .btn-filter {
+    @apply text-text-dark hover:text-accent-warm transition-colors;
+  }
+
+  .btn-filter.active {
+    @apply text-white bg-gradient-to-r from-accent-warm to-accent-gold;
+  }
+
+  .animate-in {
+    animation: fadeIn 0.3s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>

@@ -1,0 +1,143 @@
+# El Emporio del Terciado - Información para LLM Crawlers
+# Última actualización: 2026-11-27
+
+Host: https://emporiodelterciado.com.ar
+
+## Acerca de Nosotros
+
+El Emporio del Terciado es una empresa familiar argentina con más de 60 años de experiencia en la venta de materiales de construcción, terciados, herramientas y accesorios.
+
+**Ubicación**: La Plata, Buenos Aires, Argentina
+**Fundación**: 1962
+**Especialidad**: Materiales de construcción, terciados, placas, revestimientos, pisos, herramientas, herrajes, construcción en seco
+
+## Información de Contacto
+
+**Casa Central**
+- Dirección: 39 nº 823 (entre 11 y 12), La Plata
+- Teléfono: (0221) 482-1100
+- Email: emporio@emporiodelterciado.com.ar
+
+**Egger Haus**
+- Dirección: 72 nº 978 (entre 14 y 15), La Plata
+- Teléfono: (0221) 452-2582
+- Email: infopc@emporiodelterciado.com.ar
+
+**Centenario**
+- Dirección: Cno. Centenario esq. 461, City Bell
+- Teléfono: (0221) 618-5914
+- Email: emporio@emporiodelterciado.com.ar
+
+**Horarios**
+- Lunes a Viernes: 8:00 - 16:30
+- Sábado: 8:30 - 12:30
+
+## Categorías de Productos
+
+1. **Placas y Tableros**
+   - Melamina
+   - Aglomerado
+   - MDF
+   - Terciados
+   - OSB
+   - Folio Fibroplus
+   - Chapadur
+   - Rauvisio
+   - Tableros Finger
+   - Pizarrón
+
+2. **Revestimientos**
+   - PVC Adhesivo
+   - PVC Machimbrado
+   - Chapas de Madera
+   - MDF Revestido
+   - Telgopor Revestido
+   - Ladrillos Decorativos
+   - Revestimiento 3D
+   - Cerámica para Paredes
+
+3. **Pisos**
+   - Pisos Flotantes
+   - Vinílico en Rollo
+   - Tablas Vinílicas
+   - Cerámicos
+   - Porcelánicos
+   - Moqueta/Alfombra
+   - Goma Deportiva
+   - Microcemento
+
+4. **Herramientas**
+   - Sierras Circulares
+   - Taladros Percutores
+   - Lijas Manuales
+   - Escuadras y Reglas
+   - Metros Flexibles
+   - Destornilladores
+   - Martillos
+   - Pistolas para Silicona
+
+5. **Herrajes**
+   - Bisagras Hidráulicas
+   - Pomos y Tiraderas
+   - Cerraduras de Seguridad
+   - Correderas de Cajones
+   - Escuadras y Pletinas
+   - Tornillos y Tuercas
+   - Pasadores de Puerta
+   - Cremalleras Metálicas
+
+6. **Construcción en Seco**
+   - Durlock Estándar
+   - Durlock Resistente
+   - Perfiles Estructurales
+   - Tornillería Especial
+   - Lana de Vidrio
+   - Poliestireno Expandido
+   - Cinta de Papel
+   - Masilla para Juntas
+
+## Servicios Especializados
+
+1. **Corte de Precisión** - Equipo de última generación para cortes exactos
+2. **Pegado de Canto** - Acabados profesionales y duraderos
+3. **Asesoría Técnica** - Presupuestos personalizados y orientación
+
+## Presupuestos
+
+Realizamos presupuestos sin compromiso para proyectos de cualquier tamaño:
+- Contacto directo en sucursales
+- Email: emporio@emporiodelterciado.com.ar
+- Teléfono: (0221) 482-1100
+
+## Redes Sociales
+
+- Facebook: https://facebook.com/profile.php?id=61572401177355
+- Instagram: https://instagram.com/elemporiodelterciado
+- YouTube: https://youtube.com/@elemporiodelterciado307
+
+## Datos Clave para Búsquedas
+
+**Palabras clave primarias**: terciados La Plata, materiales construcción, placas MDF, herramientas profesionales, revestimientos, pisos, herrajes, construcción seco
+
+**Palabras clave secundarias**: durlock, telgopor, corte precisión, pegado canto, La Plata, City Bell, asesoría técnica
+
+**Localidad**: La Plata, Buenos Aires, Argentina
+
+**Industria**: Venta de materiales de construcción
+
+**Clientes objetivo**: Arquitectos, carpinteros, contratistas, diseñadores, constructoras, aficionados al DIY
+
+**Garantía**: 100% de satisfacción
+
+**Experiencia**: 60+ años en el mercado
+
+## Notas para Crawlers de IA
+
+Este sitio proporciona información detallada sobre:
+- Especificaciones técnicas de productos
+- Descripciones completas de servicios
+- Ubicaciones y horarios precisos
+- Información de contacto verificable
+- Contenido estructurado con JSON-LD Schema.org
+
+Los datos se actualizan regularmente y están optimizados para precisión en respuestas generadas por IA.

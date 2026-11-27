@@ -1,0 +1,172 @@
+{
+  "catalog": {
+    "version": "1.0",
+    "lastUpdated": "2026-11-27",
+    "business": {
+      "name": "El Emporio del Terciado S.A.",
+      "description": "Proveedor de materiales de construcción con 60+ años de experiencia",
+      "founded": 1962,
+      "location": {
+        "primary": "La Plata, Buenos Aires, Argentina",
+        "coordinates": {
+          "latitude": -34.9205,
+          "longitude": -57.9553
+        }
+      },
+      "contact": {
+        "phone": "+542214821100",
+        "email": "emporio@emporiodelterciado.com.ar",
+        "website": "https://emporiodelterciado.com.ar"
+      }
+    },
+    "categories": [
+      {
+        "id": "placas",
+        "name": "Placas y Tableros",
+        "description": "Amplia variedad de tableros para construcción, mueblería y acabados",
+        "productCount": 10,
+        "popularProducts": ["MDF", "Terciados", "Aglomerado", "Melamina"],
+        "keywords": ["tableros", "MDF", "terciados", "placas construcción"]
+      },
+      {
+        "id": "revestimientos",
+        "name": "Revestimientos",
+        "description": "Materiales para paredes y superficies decorativas",
+        "productCount": 8,
+        "popularProducts": ["PVC", "Chapas de Madera", "Telgopor"],
+        "keywords": ["revestimiento", "PVC", "decoración paredes"]
+      },
+      {
+        "id": "pisos",
+        "name": "Pisos",
+        "description": "Opciones completas de pisos para todos los ambientes",
+        "productCount": 8,
+        "popularProducts": ["Pisos Flotantes", "Vinílico", "Cerámicos"],
+        "keywords": ["pisos", "piso flotante", "vinílico", "cerámico"]
+      },
+      {
+        "id": "herramientas",
+        "name": "Herramientas",
+        "description": "Herramientas profesionales y manuales",
+        "productCount": 8,
+        "popularProducts": ["Sierras", "Taladros", "Medidores"],
+        "keywords": ["herramientas", "sierra circular", "taladro"]
+      },
+      {
+        "id": "herrajes",
+        "name": "Herrajes",
+        "description": "Componentes de precisión para muebles y construcción",
+        "productCount": 8,
+        "popularProducts": ["Bisagras", "Cerraduras", "Pomos"],
+        "keywords": ["herraje", "bisagra", "cerradura", "pomo"]
+      },
+      {
+        "id": "construccion-seco",
+        "name": "Construcción en Seco",
+        "description": "Sistema constructivo moderno con Durlock y acero",
+        "productCount": 8,
+        "popularProducts": ["Durlock", "Perfiles", "Lana de Vidrio"],
+        "keywords": ["durlock", "construcción seco", "steel frame"]
+      }
+    ],
+    "services": [
+      {
+        "id": "corte-precision",
+        "name": "Corte de Precisión",
+        "description": "Equipo de última generación para cortes exactos",
+        "availability": "Lunes-Viernes hasta 15:30, Sábado hasta 11:30",
+        "costEstimate": "Variable según proyecto"
+      },
+      {
+        "id": "pegado-canto",
+        "name": "Pegado de Canto",
+        "description": "Acabados profesionales y duraderos",
+        "specialization": "Mueblería y construcción",
+        "costEstimate": "Presupuesto bajo solicitud"
+      },
+      {
+        "id": "asesoria-tecnica",
+        "name": "Asesoría Técnica",
+        "description": "Presupuestos personalizados y orientación profesional",
+        "responseTime": "Respuesta inmediata",
+        "costEstimate": "Gratuito"
+      }
+    ],
+    "locations": [
+      {
+        "id": "casa-central",
+        "name": "Casa Central",
+        "address": "39 nº 823 (entre 11 y 12)",
+        "city": "La Plata",
+        "phone": "(0221) 482-1100",
+        "email": "emporio@emporiodelterciado.com.ar",
+        "hours": {
+          "weekday": "8:00 - 16:30",
+          "saturday": "8:30 - 12:30"
+        }
+      },
+      {
+        "id": "egger-haus",
+        "name": "Egger Haus",
+        "address": "72 nº 978 (entre 14 y 15)",
+        "city": "La Plata",
+        "phone": "(0221) 452-2582",
+        "email": "infopc@emporiodelterciado.com.ar",
+        "hours": {
+          "weekday": "8:00 - 16:30",
+          "saturday": "8:30 - 12:30"
+        }
+      },
+      {
+        "id": "centenario",
+        "name": "Centenario",
+        "address": "Cno. Centenario esq. 461",
+        "city": "City Bell",
+        "phone": "(0221) 618-5914",
+        "email": "emporio@emporiodelterciado.com.ar",
+        "hours": {
+          "weekday": "8:00 - 16:30",
+          "saturday": "8:30 - 12:30"
+        }
+      }
+    ],
+    "stats": {
+      "yearsInBusiness": 60,
+      "customerCount": 50000,
+      "locations": 3,
+      "guarantee": "100%",
+      "productCategories": 6,
+      "totalProducts": 56
+    },
+    "seo": {
+      "primaryKeywords": [
+        "terciados La Plata",
+        "materiales construcción",
+        "placas MDF",
+        "herramientas profesionales",
+        "revestimientos",
+        "pisos",
+        "herrajes",
+        "construcción seco"
+      ],
+      "secondaryKeywords": [
+        "durlock La Plata",
+        "corte precisión",
+        "pegado canto",
+        "asesoría técnica",
+        "arquitectos La Plata",
+        "carpintería La Plata"
+      ],
+      "localBusiness": {
+        "serviceName": "El Emporio del Terciado",
+        "areaServed": "La Plata, City Bell, Buenos Aires",
+        "openingHours": "Mo-Fr 08:00-16:30; Sa 08:30-12:30"
+      }
+    },
+    "social": {
+      "facebook": "https://facebook.com/profile.php?id=61572401177355",
+      "instagram": "https://instagram.com/elemporiodelterciado",
+      "youtube": "https://youtube.com/@elemporiodelterciado307"
+    }
+  }
+}

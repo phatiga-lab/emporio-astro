@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0">
+
+  <!-- Home Page -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Productos - Placas -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/productos/placas</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Productos - Revestimiento -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/productos/revestimiento</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Productos - Pisos -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/productos/pisos</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Productos - Herramientas -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/productos/herramientas</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Productos - Herrajes -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/productos/herrajes</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Productos - Construcción en Seco -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/productos/construccion-seco</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Servicios -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/servicios</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Contacto -->
+  <url>
+    <loc>https://emporiodelterciado.com.ar/contacto</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

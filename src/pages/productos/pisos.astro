@@ -1,0 +1,231 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+
+const productos = [
+  {
+    nombre: 'Pisos Flotantes',
+    categoria: 'flotante',
+    descripcion: 'Pisos laminados de fácil colocación',
+    especificaciones: ['Instalación rápida', 'Varias tonalidades', 'Resistente']
+  },
+  {
+    nombre: 'Vinílico en Rollo',
+    categoria: 'vinílico',
+    descripcion: 'Revestimiento vinílico continuo',
+    especificaciones: ['Impermeable', '2m-4m ancho', 'Fácil limpieza']
+  },
+  {
+    nombre: 'Tablas Vinílicas',
+    categoria: 'vinílico',
+    descripcion: 'Tablas de vinilo rígidas (SPC)',
+    especificaciones: ['Rígidas y durables', 'Aspecto madera', 'Impermeables']
+  },
+  {
+    nombre: 'Cerámicos para Piso',
+    categoria: 'cerámico',
+    descripcion: 'Baldosas cerámicas de alta resistencia',
+    especificaciones: ['Variados tamaños', 'Antideslizante', 'Fácil mantenimiento']
+  },
+  {
+    nombre: 'Porcelánicos',
+    categoria: 'porcelánico',
+    descripcion: 'Porcelato de máxima durabilidad',
+    especificaciones: ['Muy resistente', 'Aspecto piedra', 'Premium']
+  },
+  {
+    nombre: 'Moqueta/Alfombra',
+    categoria: 'textil',
+    descripcion: 'Alfombras modulares y moqueta',
+    especificaciones: ['Confortable', 'Aislante acústico', 'Variedad colores']
+  },
+  {
+    nombre: 'Goma Deportiva',
+    categoria: 'especial',
+    descripcion: 'Pisos de caucho para gimnasios',
+    especificaciones: ['Absorbe impacto', 'Antideslizante', 'Durables']
+  },
+  {
+    nombre: 'Microcemento',
+    categoria: 'especial',
+    descripcion: 'Recubrimiento continuo decorativo',
+    especificaciones: ['Aspecto moderno', 'Personalizable', 'Resistente']
+  }
+];
+---
+
+<MainLayout
+  title="Pisos | El Emporio del Terciado"
+  description="Pisos flotantes, vinílicos, cerámicos y más. Opciones para cada ambiente y presupuesto."
+>
+  <!-- Breadcrumb -->
+  <div class="bg-bg-cream border-b border-border-soft sticky top-16 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 text-sm text-text-muted">
+      <a href="/" class="hover:text-accent-warm">Inicio</a>
+      <span class="mx-2">/</span>
+      <span class="text-text-dark">Pisos</span>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-r from-primary to-primary-dark text-white py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h1 class="text-4xl font-bold mb-4">Pisos y Revestimientos de Piso</h1>
+      <p class="text-lg text-white/90">
+        Soluciones para todos los ambientes: cocina, baño, living, oficina y más
+      </p>
+    </div>
+  </section>
+
+  <!-- Filtros -->
+  <section class="bg-white border-b border-border-soft py-6 px-4 sticky top-24 z-30">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex gap-4 overflow-x-auto">
+        <button
+          class="btn-filter active px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="todos"
+          onclick="filterProducts('todos')"
+        >
+          Todos
+        </button>
+        <button
+          class="btn-filter px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="flotante"
+          onclick="filterProducts('flotante')"
+        >
+          Flotante
+        </button>
+        <button
+          class="btn-filter px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="vinílico"
+          onclick="filterProducts('vinílico')"
+        >
+          Vinílico
+        </button>
+        <button
+          class="btn-filter px-4 py-2 rounded-full text-sm font-semibold"
+          data-filter="cerámico"
+          onclick="filterProducts('cerámico')"
+        >
+          Cerámico
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grid de Pisos -->
+  <section class="py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {productos.map((producto) => (
+          <div
+            class="producto-card bg-white border border-border-soft rounded-lg overflow-hidden hover:shadow-lg transition-all hover:translate-y-[-4px]"
+            data-categoria={producto.categoria}
+          >
+            <div class="h-48 bg-gradient-to-br from-accent-gold to-accent-warm flex items-center justify-center text-white text-5xl">
+              🏠
+            </div>
+
+            <div class="p-6">
+              <span class="text-xs font-bold text-accent-warm uppercase">
+                {producto.categoria}
+              </span>
+              <h3 class="text-2xl font-bold text-primary mt-2 mb-2">
+                {producto.nombre}
+              </h3>
+              <p class="text-text-muted mb-4">
+                {producto.descripcion}
+              </p>
+
+              <div class="bg-bg-cream p-4 rounded-lg mb-6">
+                <p class="text-xs font-bold text-primary mb-3">VENTAJAS</p>
+                <ul class="space-y-1">
+                  {producto.especificaciones.map((spec) => (
+                    <li class="text-sm text-text-muted flex items-start">
+                      <span class="text-accent-warm mr-2">▸</span>
+                      {spec}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <a
+                href="/contacto"
+                class="block w-full px-4 py-3 bg-gradient-to-r from-accent-warm to-accent-gold text-white rounded-lg font-semibold text-center hover:shadow-lg transition-all hover:translate-y-[-2px]"
+              >
+                Solicitar Muestra
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="bg-gradient-to-r from-accent-warm to-accent-gold text-white py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">¿Qué tipo de piso necesitás?</h2>
+      <p class="text-lg mb-8">
+        Nuestros expertos te aconsejan según tu ambiente y presupuesto
+      </p>
+      <div class="flex gap-4 justify-center">
+        <a
+          href="tel:+542214821100"
+          class="px-6 py-3 bg-white text-accent-warm rounded-lg font-bold hover:shadow-lg transition-all"
+        >
+          Llamar
+        </a>
+        <a
+          href="/contacto"
+          class="px-6 py-3 bg-white/20 text-white rounded-lg font-bold hover:bg-white/30 transition-all border border-white"
+        >
+          Contacto
+        </a>
+      </div>
+    </div>
+  </section>
+</MainLayout>
+
+<script>
+  function filterProducts(categoria) {
+    document.querySelectorAll('.btn-filter').forEach(btn => {
+      btn.classList.remove('active');
+    });
+    document.querySelector(`[data-filter="${categoria}"]`).classList.add('active');
+
+    const cards = document.querySelectorAll('.producto-card');
+    cards.forEach(card => {
+      if (categoria === 'todos' || card.dataset.categoria === categoria) {
+        card.style.display = '';
+        card.classList.add('animate-in');
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
+
+<style is:global>
+  .btn-filter {
+    @apply text-text-dark hover:text-accent-warm transition-colors;
+  }
+
+  .btn-filter.active {
+    @apply text-white bg-gradient-to-r from-accent-warm to-accent-gold;
+  }
+
+  .animate-in {
+    animation: fadeIn 0.3s ease-in;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>

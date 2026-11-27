@@ -1,0 +1,224 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+---
+
+<MainLayout
+  title="Contacto | El Emporio del Terciado"
+  description="Contacta con El Emporio del Terciado. Teléfono, email, ubicaciones y formulario de contacto."
+>
+  <!-- Breadcrumb -->
+  <div class="bg-bg-cream border-b border-border-soft sticky top-16 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 text-sm text-text-muted">
+      <a href="/" class="hover:text-accent-warm">Inicio</a>
+      <span class="mx-2">/</span>
+      <span class="text-text-dark">Contacto</span>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-r from-primary to-primary-dark text-white py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h1 class="text-4xl font-bold mb-4">Contactanos</h1>
+      <p class="text-lg text-white/90">
+        Estamos aquí para ayudarte en tu próximo proyecto
+      </p>
+    </div>
+  </section>
+
+  <!-- Contenido Principal -->
+  <section class="py-20 bg-white px-4">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+      <!-- Formulario -->
+      <div>
+        <h2 class="text-3xl font-bold text-primary mb-8">Envíanos un Mensaje</h2>
+
+        <form class="space-y-6">
+          <div>
+            <label class="block text-sm font-semibold text-text-dark mb-2">Nombre</label>
+            <input
+              type="text"
+              placeholder="Tu nombre"
+              class="w-full px-4 py-3 border border-border-soft rounded-lg focus:outline-none focus:border-accent-warm focus:ring-2 focus:ring-accent-warm/20"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-text-dark mb-2">Email</label>
+            <input
+              type="email"
+              placeholder="tu@email.com"
+              class="w-full px-4 py-3 border border-border-soft rounded-lg focus:outline-none focus:border-accent-warm focus:ring-2 focus:ring-accent-warm/20"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-text-dark mb-2">Teléfono</label>
+            <input
+              type="tel"
+              placeholder="Tu teléfono"
+              class="w-full px-4 py-3 border border-border-soft rounded-lg focus:outline-none focus:border-accent-warm focus:ring-2 focus:ring-accent-warm/20"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-text-dark mb-2">Asunto</label>
+            <select class="w-full px-4 py-3 border border-border-soft rounded-lg focus:outline-none focus:border-accent-warm focus:ring-2 focus:ring-accent-warm/20">
+              <option>Consulta sobre productos</option>
+              <option>Presupuesto</option>
+              <option>Servicio de corte</option>
+              <option>Asesoría técnica</option>
+              <option>Otro</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold text-text-dark mb-2">Mensaje</label>
+            <textarea
+              placeholder="Cuéntanos sobre tu proyecto..."
+              rows="6"
+              class="w-full px-4 py-3 border border-border-soft rounded-lg focus:outline-none focus:border-accent-warm focus:ring-2 focus:ring-accent-warm/20"
+              required
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full px-6 py-3 bg-gradient-to-r from-accent-warm to-accent-gold text-white rounded-lg font-bold hover:shadow-lg transition-all"
+          >
+            Enviar Mensaje
+          </button>
+        </form>
+      </div>
+
+      <!-- Información de Contacto -->
+      <div>
+        <h2 class="text-3xl font-bold text-primary mb-8">Información de Contacto</h2>
+
+        <!-- Casa Central -->
+        <div class="mb-8 pb-8 border-b border-border-soft">
+          <h3 class="text-xl font-bold text-primary mb-3">Casa Central</h3>
+          <p class="text-text-dark mb-2">
+            <strong>Dirección:</strong><br/>
+            39 nº 823 (entre 11 y 12)<br/>
+            La Plata, Buenos Aires
+          </p>
+          <p class="text-text-dark mb-2">
+            <strong>Teléfono:</strong><br/>
+            <a href="tel:+542214821100" class="text-accent-warm font-semibold hover:text-accent-gold">
+              (0221) 482-1100
+            </a>
+          </p>
+          <p class="text-text-muted text-sm">
+            <strong>Horarios:</strong><br/>
+            Lunes a Viernes: 8:00 - 16:30<br/>
+            Sábado: 8:30 - 12:30
+          </p>
+        </div>
+
+        <!-- Egger Haus -->
+        <div class="mb-8 pb-8 border-b border-border-soft">
+          <h3 class="text-xl font-bold text-primary mb-3">Egger Haus</h3>
+          <p class="text-text-dark mb-2">
+            <strong>Dirección:</strong><br/>
+            72 nº 978 (entre 14 y 15)<br/>
+            La Plata, Buenos Aires
+          </p>
+          <p class="text-text-dark mb-2">
+            <strong>Teléfono:</strong><br/>
+            <a href="tel:+542214522582" class="text-accent-warm font-semibold hover:text-accent-gold">
+              (0221) 452-2582
+            </a>
+          </p>
+          <p class="text-text-muted text-sm">
+            <strong>Horarios:</strong><br/>
+            Lunes a Viernes: 8:00 - 16:30<br/>
+            Sábado: 8:30 - 12:30
+          </p>
+        </div>
+
+        <!-- Centenario -->
+        <div class="mb-8">
+          <h3 class="text-xl font-bold text-primary mb-3">Centenario</h3>
+          <p class="text-text-dark mb-2">
+            <strong>Dirección:</strong><br/>
+            Cno. Centenario esq. 461<br/>
+            City Bell, Buenos Aires
+          </p>
+          <p class="text-text-dark mb-2">
+            <strong>Teléfono:</strong><br/>
+            <a href="tel:+542216185914" class="text-accent-warm font-semibold hover:text-accent-gold">
+              (0221) 618-5914
+            </a>
+          </p>
+          <p class="text-text-muted text-sm">
+            <strong>Horarios:</strong><br/>
+            Lunes a Viernes: 8:00 - 16:30<br/>
+            Sábado: 8:30 - 12:30
+          </p>
+        </div>
+
+        <!-- Email y Redes -->
+        <div class="bg-bg-cream rounded-lg p-6">
+          <h3 class="text-lg font-bold text-primary mb-4">También podes Contactarnos por:</h3>
+          <p class="text-text-dark mb-2">
+            <strong>Email:</strong><br/>
+            <a href="mailto:emporio@emporiodelterciado.com.ar" class="text-accent-warm hover:text-accent-gold">
+              emporio@emporiodelterciado.com.ar
+            </a>
+          </p>
+          <p class="text-text-dark mb-4">
+            <strong>Email Adicional:</strong><br/>
+            <a href="mailto:infopc@emporiodelterciado.com.ar" class="text-accent-warm hover:text-accent-gold">
+              infopc@emporiodelterciado.com.ar
+            </a>
+          </p>
+          <p class="text-text-dark">
+            <strong>Redes Sociales:</strong><br/>
+            <a href="https://facebook.com/profile.php?id=61572401177355" target="_blank" rel="noopener noreferrer" class="text-accent-warm hover:text-accent-gold">
+              Facebook
+            </a>
+            {' • '}
+            <a href="https://instagram.com/elemporiodelterciado" target="_blank" rel="noopener noreferrer" class="text-accent-warm hover:text-accent-gold">
+              Instagram
+            </a>
+            {' • '}
+            <a href="https://youtube.com/@elemporiodelterciado307" target="_blank" rel="noopener noreferrer" class="text-accent-warm hover:text-accent-gold">
+              YouTube
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="bg-gradient-to-r from-accent-warm to-accent-gold text-white py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">¿Urgente? Llámanos Ahora</h2>
+      <p class="text-lg mb-8">
+        Nuestro equipo está disponible para atenderte en cualquiera de nuestras sucursales
+      </p>
+      <a
+        href="tel:+542214821100"
+        class="inline-block px-8 py-4 bg-white text-accent-warm rounded-lg font-bold hover:shadow-lg transition-all text-lg"
+      >
+        📞 (0221) 482-1100
+      </a>
+    </div>
+  </section>
+</MainLayout>
+
+<script>
+  // Manejo del formulario
+  const form = document.querySelector('form');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // En producción, esto se enviaría a un servidor
+      alert('Gracias por tu mensaje. Nos contactaremos pronto!');
+      form.reset();
+    });
+  }
+</script>

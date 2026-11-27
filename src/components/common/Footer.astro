@@ -1,0 +1,60 @@
+---
+/**
+ * Footer.astro - Pie de página
+ * - 4 columnas
+ * - Info de sucursales
+ * - Redes sociales
+ */
+---
+
+<footer class="bg-primary text-white mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+      <!-- Empresa -->
+      <div>
+        <h3 class="text-lg font-bold text-accent-gold mb-4">El Emporio</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/nosotros" class="hover:text-accent-gold transition-colors">Nosotros</a></li>
+          <li><a href="/servicios" class="hover:text-accent-gold transition-colors">Servicios</a></li>
+          <li><a href="/contacto" class="hover:text-accent-gold transition-colors">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Productos -->
+      <div>
+        <h3 class="text-lg font-bold text-accent-gold mb-4">Productos</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/productos/placas" class="hover:text-accent-gold transition-colors">Placas</a></li>
+          <li><a href="/productos/revestimiento" class="hover:text-accent-gold transition-colors">Revestimiento</a></li>
+          <li><a href="/productos/pisos" class="hover:text-accent-gold transition-colors">Pisos</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacto -->
+      <div>
+        <h3 class="text-lg font-bold text-accent-gold mb-4">Contacto</h3>
+        <div class="space-y-2 text-sm">
+          <p class="font-semibold">Casa Central</p>
+          <p class="text-white/80">39 nº 823, La Plata</p>
+          <a href="tel:+542214821100" class="text-accent-gold hover:text-accent-warm transition-colors">
+            (0221) 482-1100
+          </a>
+        </div>
+      </div>
+
+      <!-- Redes -->
+      <div>
+        <h3 class="text-lg font-bold text-accent-gold mb-4">Síguenos</h3>
+        <div class="flex gap-4">
+          <a href="https://facebook.com/profile.php?id=61572401177355" target="_blank" rel="noopener noreferrer" class="hover:text-accent-gold transition-colors">f</a>
+          <a href="https://instagram.com/elemporiodelterciado" target="_blank" rel="noopener noreferrer" class="hover:text-accent-gold transition-colors">📷</a>
+          <a href="https://youtube.com/@elemporiodelterciado307" target="_blank" rel="noopener noreferrer" class="hover:text-accent-gold transition-colors">▶️</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/20 pt-8 text-center text-sm text-white/70">
+      <p>&copy; 2026 El Emporio del Terciado | 60+ años de Calidad</p>
+    </div>
+  </div>
+</footer>
