@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install --legacy-peer-deps",
+  "framework": "astro",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "env": {
+    "PUBLIC_SANITY_PROJECT_ID": "@PUBLIC_SANITY_PROJECT_ID",
+    "PUBLIC_SANITY_DATASET": "@PUBLIC_SANITY_DATASET"
+  }
+}
