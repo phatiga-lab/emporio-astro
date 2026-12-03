@@ -4,9 +4,7 @@
  * imagery: architectural photography · signature: large hero photograph of professional interior
  * axes: white/black/red · posture: editorial · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P_ H_ E_ S_ R_ V_ · weakest: none, all systems go */
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap");
-@import url("./tokens.css");
-@import url("./base.css");
+/* Fonts & base imported in index.html */
 
 /* Page Structure */
 html, body {
